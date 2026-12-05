@@ -1,0 +1,6 @@
+"Analysis","Observations","Coefficient","Statistic","p_value","Kendall_tau_b"
+"PVPI vs VExUS grade at T1","60","rho = 0.781 (0.646 to 0.849)","S = 7893.9","<0.001","0.644 (<0.001)"
+"PVPI vs VExUS grade at T3","60","rho = 0.946 (0.913 to 0.960)","S = 1959.0","<0.001","0.841 (<0.001)"
+"PVPI vs VExUS grade at T4","60","rho = 0.942 (0.906 to 0.957)","S = 2087.8","<0.001","0.835 (<0.001)"
+"Delta PVPI vs Delta VExUS (T1 -> T3)","60","rho = 0.857 (0.785 to 0.903)","S = 5155.9","<0.001","—"
+"Repeated-measures correlation (T1, T3, T4)","180 (60 patients)","r_rm = 0.917 (0.884 to 0.942)","df = 119","<0.001","—"
