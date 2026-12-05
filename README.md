@@ -66,14 +66,6 @@ icu-hemodynamics-biostats-pipeline/
 
 ---
 
-## Author & Contact
-
-**Dr. Islam E. Elnemr, MBBCh, M.Sc., FCCS**
-Critical Care Medicine Specialist | Neurology M.Sc. Candidate | Applied Biostatistician
-- **ORCID:** [0000-0002-4415-7304](https://orcid.org/0000-0002-4415-7304)
-- **GitHub:** [github.com/Elnemr2](https://github.com/Elnemr2)
-- **LinkedIn:** [linkedin.com/in/islamelnemr](https://www.linkedin.com/in/islamelnemr)
-
 ## License
 
 This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
