@@ -1,5 +1,7 @@
 # ICU Hemodynamics & Venous Congestion Biostatistics Pipeline (R)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24869210.svg)](https://doi.org/10.5281/zenodo.24869210)
+
 A clean, fully reproducible R biostatistical workflow for longitudinal critical care hemodynamic and venous congestion cohort studies (e.g., **PVPI & VExUS** evaluation during fluid challenges in septic shock).
 
 > **Data Privacy & Reproducibility Notice:**
