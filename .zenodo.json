@@ -1,0 +1,26 @@
+{
+  "title": "ICU Hemodynamics and Venous Congestion Biostatistics Pipeline (R)",
+  "description": "Reproducible R pipeline for longitudinal ICU haemodynamic cohort studies: Friedman and Holm-adjusted Wilcoxon tests, linear mixed-effects models, repeated-measures correlation, ROC analysis with DeLong tests, Cohen's kappa and Firth penalised logistic regression. Synthetic data modelled on a real clinical research project; original data withheld for confidentiality.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Elnemr, Islam Elsayed",
+      "orcid": "0000-0002-4415-7304"
+    }
+  ],
+  "keywords": [
+    "biostatistics",
+    "R",
+    "reproducible research",
+    "synthetic data",
+    "critical care",
+    "linear mixed-effects model",
+    "ROC analysis",
+    "DeLong test",
+    "Firth regression",
+    "repeated-measures correlation",
+    "venous congestion"
+  ]
+}
